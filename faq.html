@@ -1,0 +1,229 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | HealthyFood</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        .faq-hero {
+            background: linear-gradient(135deg, #9B59B6, #8E44AD);
+        }
+
+        .accordion-item {
+            border-bottom: 1px solid #eee;
+        }
+
+        .accordion-header {
+            cursor: pointer;
+            padding: 1.5rem;
+            background: #f9f9f9;
+            border-radius: 8px;
+            margin-bottom: 0.5rem;
+        }
+
+            .accordion-header:hover {
+                background: #f0f0f0;
+            }
+
+        .accordion-content {
+            padding: 1.5rem;
+            display: none;
+        }
+
+            .accordion-content.is-active {
+                display: block;
+            }
+    </style>
+</head>
+<body>
+    <!-- Хедер -->
+    <nav class="navbar is-fixed-top is-light">
+        <div class="container">
+            <div class="navbar-brand">
+                <a class="navbar-item" href="index.html">
+                    <strong>🥗 HealthyFood</strong>
+                </a>
+            </div>
+            <div class="navbar-menu">
+                <div class="navbar-end">
+                    <a class="navbar-item" href="index.html">Главная</a>
+                    <a class="navbar-item" href="#services">Услуги</a>
+                    <a class="navbar-item is-active" href="faq.html">FAQ</a>
+                    <a class="navbar-item" href="contacts.html">Контакты</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Герой-секция -->
+    <section class="hero is-medium faq-hero has-text-white">
+        <div class="hero-body">
+            <div class="container has-text-centered">
+                <h1 class="title is-1 has-text-white">Часто задаваемые вопросы</h1>
+                <p class="subtitle is-4 has-text-white">Ответы на самые популярные вопросы о нашем сервисе</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Аккордеон -->
+    <section class="section">
+        <div class="container">
+            <div class="columns is-centered">
+                <div class="column is-8">
+                    <!-- Вопрос 1 -->
+                    <div class="accordion-item mb-4">
+                        <div class="accordion-header" onclick="toggleAccordion(this)">
+                            <h3 class="title is-5">
+                                <i class="fas fa-question-circle has-text-primary mr-3"></i>
+                                Как начать пользоваться сервисом?
+                            </h3>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="content">
+                                <p>1. Оставьте заявку на сайте или позвоните нам</p>
+                                <p>2. Наш менеджер свяжется с вами для уточнения деталей</p>
+                                <p>3. Выбираете подходящий рацион и время доставки</p>
+                                <p>4. Получаете первый заказ в удобное время</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Вопрос 2 -->
+                    <div class="accordion-item mb-4">
+                        <div class="accordion-header" onclick="toggleAccordion(this)">
+                            <h3 class="title is-5">
+                                <i class="fas fa-question-circle has-text-primary mr-3"></i>
+                                Можно ли изменить рацион в процессе?
+                            </h3>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="content">
+                                <p>Да, конечно! Вы можете изменить рацион за 24 часа до следующей доставки.</p>
+                                <p>Для этого:</p>
+                                <ul>
+                                    <li>Позвоните нашему менеджеру</li>
+                                    <li>Или напишите в чат поддержки</li>
+                                    <li>Или измените в личном кабинете на сайте</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Вопрос 3 -->
+                    <div class="accordion-item mb-4">
+                        <div class="accordion-header" onclick="toggleAccordion(this)">
+                            <h3 class="title is-5">
+                                <i class="fas fa-question-circle has-text-primary mr-3"></i>
+                                Есть ли доставка в выходные дни?
+                            </h3>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="content">
+                                <p>Да, мы доставляем 7 дней в неделю!</p>
+                                <p>График доставки:</p>
+                                <ul>
+                                    <li><strong>Пн-Пт:</strong> с 8:00 до 22:00</li>
+                                    <li><strong>Сб-Вс:</strong> с 9:00 до 20:00</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Вопрос 4 -->
+                    <div class="accordion-item mb-4">
+                        <div class="accordion-header" onclick="toggleAccordion(this)">
+                            <h3 class="title is-5">
+                                <i class="fas fa-question-circle has-text-primary mr-3"></i>
+                                Как происходит оплата?
+                            </h3>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="content">
+                                <p>Мы принимаем несколько способов оплаты:</p>
+                                <ul>
+                                    <li>💳 Банковской картой (онлайн)</li>
+                                    <li>📱 Apple Pay / Google Pay</li>
+                                    <li>💵 Наличными курьеру при получении</li>
+                                    <li>🏦 По безналичному расчёту для юридических лиц</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Вопрос 5 -->
+                    <div class="accordion-item mb-4">
+                        <div class="accordion-header" onclick="toggleAccordion(this)">
+                            <h3 class="title is-5">
+                                <i class="fas fa-question-circle has-text-primary mr-3"></i>
+                                Можно ли заказать пробный день?
+                            </h3>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="content">
+                                <p>Да! Мы предлагаем пробный день со скидкой 50%.</p>
+                                <p>В пробный день вы получаете:</p>
+                                <ul>
+                                    <li>Полный дневной рацион (завтрак, обед, ужин + перекус)</li>
+                                    <li>Консультацию диетолога</li>
+                                    <li>Возможность изменить блюда по вкусу</li>
+                                </ul>
+                                <p>Для заказа пробного дня нажмите кнопку "Заказать пробный день" на главной странице.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer has-background-dark has-text-white">
+        <div class="container">
+            <div class="columns">
+                <div class="column">
+                    <h3 class="title is-4 has-text-white">HealthyFood</h3>
+                    <p>Доставка здорового питания</p>
+                </div>
+                <div class="column">
+                    <h3 class="title is-4 has-text-white">Навигация</h3>
+                    <p><a class="has-text-white" href="index.html">Главная</a></p>
+                    <p><a class="has-text-white" href="faq.html">FAQ</a></p>
+                    <p><a class="has-text-white" href="contacts.html">Контакты</a></p>
+                </div>
+                <div class="column">
+                    <h3 class="title is-4 has-text-white">Контакты</h3>
+                    <p><i class="fas fa-phone"></i> +7 (999) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> hello@healthyfood.ru</p>
+                </div>
+                <div class="column">
+                    <h3 class="title is-4 has-text-white">Соцсети</h3>
+                    <a class="has-text-white" href="#"><i class="fab fa-vk"></i> ВКонтакте</a><br>
+                    <a class="has-text-white" href="#"><i class="fab fa-telegram"></i> Telegram</a><br>
+                    <a class="has-text-white" href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                </div>
+            </div>
+            <p class="has-text-centered">© 2025 HealthyFood. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Простой аккордеон на JavaScript
+        function toggleAccordion(header) {
+            const content = header.nextElementSibling;
+            const isActive = content.classList.contains('is-active');
+
+            // Закрыть все открытые элементы
+            document.querySelectorAll('.accordion-content.is-active').forEach(item => {
+                item.classList.remove('is-active');
+            });
+
+            // Если элемент не был активен - открываем
+            if (!isActive) {
+                content.classList.add('is-active');
+            }
+        }
+    </script>
+</body>
+</html>

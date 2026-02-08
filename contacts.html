@@ -1,0 +1,222 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты | HealthyFood</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        .hero-contact {
+            background: linear-gradient(135deg, #3498DB, #2ECC71);
+        }
+
+        .map-container {
+            height: 300px;
+            background: #f5f5f5;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body>
+    <!-- Хедер (одинаковый для всех страниц) -->
+    <nav class="navbar is-fixed-top is-light">
+        <div class="container">
+            <div class="navbar-brand">
+                <a class="navbar-item" href="index.html">
+                    <strong>🥗 HealthyFood</strong>
+                </a>
+            </div>
+            <div class="navbar-menu">
+                <div class="navbar-end">
+                    <a class="navbar-item" href="index.html">Главная</a>
+                    <a class="navbar-item" href="#services">Услуги</a>
+                    <a class="navbar-item" href="faq.html">FAQ</a>
+                    <a class="navbar-item is-active" href="contacts.html">Контакты</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Герой-секция -->
+    <section class="hero is-medium hero-contact has-text-white">
+        <div class="hero-body">
+            <div class="container has-text-centered">
+                <h1 class="title is-1 has-text-white">Свяжитесь с нами</h1>
+                <p class="subtitle is-4 has-text-white">Мы всегда рады помочь и ответить на ваши вопросы</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Основной контент -->
+    <section class="section">
+        <div class="container">
+            <div class="columns">
+                <!-- Форма обратной связи -->
+                <div class="column is-6">
+                    <h2 class="title is-3">Оставьте заявку</h2>
+                    <form id="contactForm">
+                        <!-- Имя -->
+                        <div class="field">
+                            <label class="label">Имя</label>
+                            <div class="control">
+                                <input class="input" type="text" placeholder="Ваше имя" required>
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="field">
+                            <label class="label">Email</label>
+                            <div class="control">
+                                <input class="input" type="email" placeholder="example@email.com" required>
+                            </div>
+                        </div>
+
+                        <!-- Тема -->
+                        <div class="field">
+                            <label class="label">Тема</label>
+                            <div class="control">
+                                <div class="select is-fullwidth">
+                                    <select required>
+                                        <option value="" disabled selected>Выберите тему</option>
+                                        <option>Заказ питания</option>
+                                        <option>Консультация диетолога</option>
+                                        <option>Вопрос по доставке</option>
+                                        <option>Сотрудничество</option>
+                                        <option>Другое</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Сообщение -->
+                        <div class="field">
+                            <label class="label">Сообщение</label>
+                            <div class="control">
+                                <textarea class="textarea" placeholder="Ваше сообщение..." rows="5" required></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Чекбокс -->
+                        <div class="field">
+                            <div class="control">
+                                <label class="checkbox">
+                                    <input type="checkbox" required>
+                                    Соглашаюсь на обработку персональных данных
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Кнопка отправки -->
+                        <div class="field">
+                            <div class="control">
+                                <button class="button is-primary is-medium" type="submit">
+                                    <span>Отправить сообщение</span>
+                                    <span class="icon"><i class="fas fa-paper-plane"></i></span>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Контактная информация -->
+                <div class="column is-6">
+                    <div class="content">
+                        <h3 class="title is-3">Наши контакты</h3>
+
+                        <div class="box">
+                            <article class="media">
+                                <div class="media-left">
+                                    <span class="icon has-text-primary">
+                                        <i class="fas fa-map-marker-alt fa-2x"></i>
+                                    </span>
+                                </div>
+                                <div class="media-content">
+                                    <p><strong>Адрес:</strong><br>Москва, ул. Здоровая, 25</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="box">
+                            <article class="media">
+                                <div class="media-left">
+                                    <span class="icon has-text-primary">
+                                        <i class="fas fa-phone fa-2x"></i>
+                                    </span>
+                                </div>
+                                <div class="media-content">
+                                    <p><strong>Телефон:</strong><br>+7 (999) 123-45-67</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="box">
+                            <article class="media">
+                                <div class="media-left">
+                                    <span class="icon has-text-primary">
+                                        <i class="fas fa-envelope fa-2x"></i>
+                                    </span>
+                                </div>
+                                <div class="media-content">
+                                    <p><strong>Email:</strong><br>hello@healthyfood.ru</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- Карта (заглушка) -->
+                        <div class="map-container has-text-centered">
+                            <div class="is-flex is-align-items-center is-justify-content-center h-100">
+                                <div>
+                                    <i class="fas fa-map-marked-alt fa-3x has-text-grey-light"></i>
+                                    <p class="mt-3">Карта расположения</p>
+                                    <p class="has-text-grey">ул. Здоровая, 25, Москва</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер (одинаковый для всех страниц) -->
+    <footer class="footer has-background-dark has-text-white">
+        <div class="container">
+            <div class="columns">
+                <div class="column">
+                    <h3 class="title is-4 has-text-white">HealthyFood</h3>
+                    <p>Доставка здорового питания</p>
+                </div>
+                <div class="column">
+                    <h3 class="title is-4 has-text-white">Навигация</h3>
+                    <p><a class="has-text-white" href="index.html">Главная</a></p>
+                    <p><a class="has-text-white" href="faq.html">FAQ</a></p>
+                    <p><a class="has-text-white" href="contacts.html">Контакты</a></p>
+                </div>
+                <div class="column">
+                    <h3 class="title is-4 has-text-white">Контакты</h3>
+                    <p><i class="fas fa-phone"></i> +7 (999) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> hello@healthyfood.ru</p>
+                </div>
+                <div class="column">
+                    <h3 class="title is-4 has-text-white">Соцсети</h3>
+                    <a class="has-text-white" href="#"><i class="fab fa-vk"></i> ВКонтакте</a><br>
+                    <a class="has-text-white" href="#"><i class="fab fa-telegram"></i> Telegram</a><br>
+                    <a class="has-text-white" href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                </div>
+            </div>
+            <p class="has-text-centered">© 2025 HealthyFood. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Обработка формы
+        document.getElementById('contactForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            alert('Спасибо! Ваше сообщение отправлено. Мы свяжемся с вами в ближайшее время.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

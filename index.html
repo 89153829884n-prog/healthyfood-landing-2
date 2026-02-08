@@ -1,0 +1,137 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthyFood — Доставка здорового питания</title>
+    <!-- Bulma CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        .hero {
+            background: linear-gradient(135deg, #2ECC71, #1ABC9C);
+        }
+
+        .card {
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        footer {
+            background: #2C3E50;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <!-- Хедер -->
+    <nav class="navbar is-fixed-top is-light" role="navigation" aria-label="main navigation">
+        <div class="container">
+            <div class="navbar-brand">
+                <a class="navbar-item" href="#">
+                    <strong>🥗 HealthyFood</strong>
+                </a>
+            </div>
+            <div class="navbar-menu">
+                <div class="navbar-end">
+                    <a class="navbar-item is-active" href="index.html">Главная</a>
+                    <a class="navbar-item" href="#services">Услуги</a>
+                    <a class="navbar-item" href="faq.html">FAQ</a>
+                    <a class="navbar-item" href="contacts.html">Контакты</a>
+                    <a class="button is-success" href="#order">Заказать</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Герой-секция -->
+    <section class="hero is-medium is-success">
+        <div class="hero-body">
+            <div class="container has-text-centered">
+                <h1 class="title is-1">Здоровое питание с доставкой</h1>
+                <p class="subtitle is-4">Ежедневные рационы от шеф-повара. Без сахара, глютена и консервантов.</p>
+                <a href="#order" class="button is-light is-large">
+                    <span>Заказать пробный день</span>
+                    <span class="icon"><i class="fas fa-arrow-right"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- О нас -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="columns is-vcentered">
+                <div class="column is-half">
+                    <h2 class="title is-2">О нашем сервисе</h2>
+                    <p class="is-size-5">
+                        Мы готовим сбалансированные блюда из органических продуктов.
+                        Каждый рацион разработан диетологами и шеф-поварами.
+                        Доставка ежедневно в удобное для вас время.
+                    </p>
+                </div>
+                <div class="column is-half">
+                    <img src="https://via.placeholder.com/600x400/2ECC71/FFFFFF?text=Здоровое+питание" alt="Здоровое питание" class="is-rounded">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" class="section has-background-light">
+        <div class="container">
+            <h2 class="title is-2 has-text-centered">Наши услуги</h2>
+            <div class="columns">
+                <div class="column">
+                    <div class="card">
+                        <div class="card-content has-text-centered">
+                            <span class="icon is-large has-text-success"><i class="fas fa-utensils fa-3x"></i></span>
+                            <h3 class="title is-4">Готовые рационы</h3>
+                            <p>Завтрак, обед, ужин + перекусы на каждый день.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="column">
+                    <div class="card">
+                        <div class="card-content has-text-centered">
+                            <span class="icon is-large has-text-success"><i class="fas fa-truck fa-3x"></i></span>
+                            <h3 class="title is-4">Быстрая доставка</h3>
+                            <p>Привезём в любое время с 8:00 до 22:00.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="column">
+                    <div class="card">
+                        <div class="card-content has-text-centered">
+                            <span class="icon is-large has-text-success"><i class="fas fa-user-md fa-3x"></i></span>
+                            <h3 class="title is-4">Консультация диетолога</h3>
+                            <p>Поможем подобрать рацион под ваши цели.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer id="contact" class="footer has-background-dark has-text-white">
+        <div class="container">
+            <div class="columns">
+                <div class="column">
+                    <h3 class="title is-4 has-text-white">Контакты</h3>
+                    <p><i class="fas fa-phone"></i> +7 (999) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> hello@healthyfood.ru</p>
+                </div>
+                <div class="column">
+                    <h3 class="title is-4 has-text-white">Соцсети</h3>
+                    <a class="has-text-white" href="#"><i class="fab fa-vk"></i> ВКонтакте</a><br>
+                    <a class="has-text-white" href="#"><i class="fab fa-telegram"></i> Telegram</a><br>
+                    <a class="has-text-white" href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                </div>
+            </div>
+            <p class="has-text-centered">© 2025 HealthyFood. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
